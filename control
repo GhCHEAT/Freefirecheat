@@ -1,0 +1,9 @@
+Package: com.ghcheat.freefirecheat
+Name: FreeFireCheat
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Tweak de ejemplo para Free Fire (memoria/velocidad) - uso educativo
+Maintainer: GhCHEAT
+Author: GhCHEAT
+Section: Tweaks
+Depends: mobilesubstrate
