@@ -1,0 +1,5 @@
+#!/bin/sh
+chmod 755 /Library/MobileSubstrate/DynamicLibraries/FreeFireCheat.dylib
+chmod 644 /Library/MobileSubstrate/DynamicLibraries/FreeFireCheat.plist
+killall -9 FreeFire 2>/dev/null
+exit 0
